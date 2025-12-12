@@ -1,0 +1,8 @@
+﻿{
+  "conversation_id": "12345",
+  "messages": [
+    {"role": "user", "content": "What is machine learning?"},
+    {"role": "assistant", "content": "Machine learning is a field of AI that enables systems to learn from data."},
+    {"role": "user", "content": "Can you explain supervised learning?"}
+  ]
+}

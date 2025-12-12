@@ -1,0 +1,13 @@
+﻿{
+  "message_id": "xyz789",
+  "contexts": [
+    {
+      "id": "doc1",
+      "text": "Supervised learning is a type of machine learning where a model learns from labeled input-output pairs."
+    },
+    {
+      "id": "doc2",
+      "text": "Supervised learning algorithms include linear regression, logistic regression, SVMs, and neural networks."
+    }
+  ]
+}
